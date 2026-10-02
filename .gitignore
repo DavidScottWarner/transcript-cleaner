@@ -1,0 +1,29 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Editor
+.vscode/
+
+# macOS
+.DS_Store
+
+# Word documents (often interview transcripts)
+*.docx
+
+# Study dictionaries (may contain project-specific terms)
+Dictionary Files/
+
+# Environment files
+.env
+.env.*
+*.env
+
+# Local settings and saved API key (also stored in the home folder; see README)
+.transcript_cleaner/
+config.json
+custom_terms.json
+timing_history.json
